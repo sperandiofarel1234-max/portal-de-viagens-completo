@@ -1,0 +1,36 @@
+.hero {
+  text-align: center;
+  padding: 8rem 2rem;
+  background: linear-gradient(rgba(10, 37, 64, 0.85), rgba(10, 37, 64, 0.85)),
+    url("https://picsum.photos/id/1015/2000/1200") center/cover no-repeat;
+  color: white;
+  border-radius: 0 0 30px 30px;
+}
+
+.title {
+  font-size: 3.8rem;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1.6rem;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+  opacity: 0.95;
+}
+
+.ctaButton {
+  background-color: #00bfff;
+  color: white;
+  padding: 1rem 3rem;
+  font-size: 1.3rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.ctaButton:hover {
+  transform: scale(1.08);
+  background-color: #0099cc;
+}
